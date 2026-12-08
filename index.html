@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Amare Mulatie Dehnaw’s academic profile, research, publications, teaching, and CV.">
+<title>Amare Mulatie Dehnaw | Academic Website</title>
+<style>
+:root {
+  color-scheme: dark;
+  --background: #424242;
+  --text: #fafafa;
+  --muted: #e1e1e1;
+  --link: #73d7f4;
+  --border: #9c9c9c;
+  --surface: #4b4b4b;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #fff;
+  --text: #252b30;
+  --muted: #49545e;
+  --link: #00667c;
+  --border: #aeb9bd;
+  --surface: #f1f5f6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--text);
+  font: 1.06rem/1.58 system-ui, sans-serif;
+}
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+.wrap { width: min(1140px, calc(100% - 3rem)); margin-inline: auto; }
+header { border-bottom: 1px solid var(--border); }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.7rem; padding: 1rem 0; }
+nav a { color: var(--text); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 8px; }
+.brand { font-weight: 750; margin-right: 1.3rem; }
+button { cursor: pointer; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 5px; padding: .4rem .65rem; font: inherit; line-height: 1; }
+.layout { flex: 1; display: grid; grid-template-columns: 215px minmax(0, 765px); gap: 3rem; padding-block: 2.2rem 4rem; }
+aside { font-size: .9rem; }
+aside h2 { font-size: 1.08rem; margin: .6rem 0 .25rem; }
+aside p { margin: .25rem 0 .9rem; color: var(--muted); }
+aside ul { list-style: none; margin: 0; padding: 0; }
+aside li { margin: .35rem 0; }
+.portrait { display: block; width: 172px; height: 172px; object-fit: cover; border: 1px solid var(--border); padding: 4px; border-radius: 50%; }
+h1, h2, h3 { line-height: 1.18; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.1rem); margin: 0 0 1rem; }
+main h2 { font-size: 1.36rem; margin: 1.8rem 0 .7rem; }
+main p { margin: 0 0 1rem; }
+main li { margin-block: .55rem; }
+main ul, main ol { padding-left: 1.4rem; }
+.citations { font-size: .98rem; }
+.citations li { padding-inline-start: .3rem; margin-block: .85rem; }
+footer { border-top: 1px solid var(--border); color: var(--muted); padding-block: 1.15rem; font-size: .87rem; }
+[hidden] { display: none !important; }
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 2rem); }
+  .layout { grid-template-columns: 1fr; gap: 1.75rem; padding-top: 1.5rem; }
+  aside { border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+  aside ul { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  .portrait { width: 115px; height: 115px; }
+  nav { gap: .6rem 1rem; }
+  .brand { flex-basis: 100%; }
+}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="#home">Amare Mulatie Dehnaw</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#talks">Talks</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#cv">CV</a>
+    <button id="theme" type="button" aria-label="Switch to light mode" hidden>☾</button>
+  </nav>
+</header>
+<div class="wrap layout">
+  <aside aria-label="Academic profile">
+    <img class="portrait" src="data:image/jpeg;base64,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" alt="Portrait of Amare Mulatie Dehnaw" width="172" height="172">
+    <h2>Amare Mulatie Dehnaw, Ph.D.</h2>
+    <p>Artificial intelligence, autonomous systems, and optical sensing</p>
+    <p>National Taipei University of Technology<br>Taiwan</p>
+    <ul>
+      <li><a href="mailto:amare.mulatie@ntut.edu.tw">University email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=CCpeFAgAAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-7831-1728">ORCID</a></li>
+      <li><a href="https://www.linkedin.com/in/amare-mulatie-dehnaw-6a4872158/">LinkedIn</a></li>
+      <li><a href="https://www.webofscience.com/wos/author/record/LKM-5834-2024">Web of Science</a></li>
+    </ul>
+  </aside>
+  <main id="content">
+    <section id="home">
+      <h1 tabindex="-1">Amare Mulatie Dehnaw, Ph.D.</h1>
+      <p>I am a postdoctoral researcher at <strong>National Taipei University of Technology (Taipei Tech)</strong> and an incoming Assistant Professor in the <strong>AIAM program at National Taipei University (NTPU)</strong>, starting February 1, 2027.</p>
+      <p>I use machine learning to interpret sensor data and help autonomous systems make decisions under uncertainty. My work includes deep learning for fiber-optic sensing, intelligent robotics, and safety-aware reinforcement learning for autonomous driving.</p>
+      <h2>Research interests</h2>
+      <ul>
+        <li><strong>Artificial intelligence</strong> · Deep learning, ensemble learning, and edge AI</li>
+        <li><strong>Autonomous systems</strong> · Risk-aware decision-making, motion planning, and control</li>
+        <li><strong>Intelligent sensing</strong> · Fiber Bragg grating sensors, optical wireless communication, and signal processing</li>
+      </ul>
+      <h2>Academic background</h2>
+      <p>I earned my Ph.D. in Electrical Engineering and Computer Science from Taipei Tech and my M.Sc. and B.Sc. in Information Science from Addis Ababa University and Jimma University. Before moving to Taiwan, I taught Information Systems and served as department head at Wolkite University.</p>
+    </section>
+    <section id="research">
+      <h1 tabindex="-1">Research</h1>
+      <h2>Safety-aware autonomous driving</h2>
+      <p>I study reinforcement learning for driving decisions and vehicle control under uncertainty. My current work examines risk-aware experience replay at unsignalized intersections and combines learned vehicle control with safety supervision and trajectory tracking.</p>
+      <h2>Optical sensing and edge AI</h2>
+      <p>I develop learning methods that recover temperature, vibration, and liquid-level measurements from fiber Bragg grating spectra. I also study compact models for edge devices and methods for transmitting sensor signals over fiber and free-space optical links.</p>
+      <h2>Robotics and smart manufacturing</h2>
+      <p>My work applies optical sensing and ensemble learning to robotic-arm motion recognition and joint-angle estimation. I have also contributed to research on deep learning for defect detection in smart packaging.</p>
+    </section>
+    <section id="publications">
+      <h1 tabindex="-1">Publications</h1>
+      <p><a href="https://scholar.google.com/citations?user=CCpeFAgAAAAJ">Google Scholar profile</a></p>
+      <h2>Peer-reviewed journal articles</h2>
+      <ol class="citations">
+        <li>C.-W. Xue, B.-Y. Zhou, C.-K. Yao, <strong>A. M. Dehnaw</strong>, P.-C. Liu, W.-C. Hsu, Y. C. Manie, and P.-C. Peng, “A Hybrid LNN-LLM Framework for FBG Water-Level Sensing: One Edge LLM, Two Roles in Design and Supervision,” IEEE Sensors Journal, early access, Nov. 26, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11815958">Publication link</a></li>
+        <li>B. Simachew, C.-K. Yao, W.-L. Wu, Y.-L. Chen, C.-Z. Tsai, P.-C. Liu, Y. C. Manie, <strong>A. M. Dehnaw</strong>, Y.-L. Chang, and P.-C. Peng, “Intelligent demodulation of overlapping spectra in FBG-PMFBG sensing based on a spiking neural network,” Applied Sciences, vol. 16, no. 20, Art. no. 10238, 2026. <a href="https://www.mdpi.com/2076-3417/16/20/10238">Publication link</a></li>
+        <li><strong>A. M. Dehnaw</strong>, C.-Y. Chang, C.-K. Yao, M.-J. Ho, N.-T. Hu, C.-S. Chen, and P.-C. Peng, &quot;FBG Sensor-Integrated Robotic Arm Motion and Joint-Angle Recognition Using Heterogeneous Ensemble Stacked Generalization Learning,&quot; in IEEE Sensors Journal, vol. 26, no. 20, pp. 31114-31124, 15 Oct.15, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11686196">Publication link</a></li>
+        <li>S.-H. Yang, C.-K. Yao, <strong>A. M. Dehnaw</strong>, Y.-Q. Zhuang, and P.-C. Peng, “A dual-FBG sensor with machine learning for microstrain-temperature decoupling under cyanoacrylate bonding toward catheter applications,” Micromachines, vol. 17, no. 5, Art. no. 682, 2026. <a href="https://www.mdpi.com/2072-666X/17/6/682">Publication link</a></li>
+        <li>P.-C. Liu, <strong>A. M. Dehnaw</strong>, Y.-L. Chen, Y.-T. Wang, Y.-R. Zhang, J.-H. Tieh, C.-K. Yao, and P.-C. Peng, “Long-distance fiber sensing networks with AI-assisted condition monitoring for temperature–vibration decoupling using a single FBG,” Electronics, vol. 15, no. 2289, 2026. <a href="https://www.mdpi.com/2079-9292/15/11/2289">Publication link</a></li>
+        <li>Dellimore, R.A.; Li, J.-W.; Huang, H.-W.; <strong>Dehnaw, A.M.</strong>; Yao, C.-K.; Liu, P.-C.; Peng, P.-C. Reinforcement Learning Technique for Self-Healing FBG Sensor Systems in Optical Wireless Communication Networks. Appl. Sci. 2026, 16, 1012. <a href="https://doi.org/10.3390/app16021012">Publication link</a></li>
+        <li>S. K. Nagi, <strong>A. M. Dehnaw</strong>, C.-K. Yao, P.-C. Liu, Z.-G. Zhong, and M. A. Arockiyadoss, “Numerical Square Method-Enhanced Ensemble Deep Learning for Accurate Demodulation of FBG Spectra,” Journal of Lightwave Technology, early access, pp. 1–11, Dec. 26, 2025. <a href="https://doi.org/10.1109/JLT.2025.3648371">Publication link</a></li>
+        <li>Arockiyadoss, M.A.; Yao, C.-K.; Liu, P.-C.; Kumar, P.; Nagi, S.K.; <strong>Dehnaw, A.M.</strong>; Peng, P.-C. Spectral Demodulation of Mixed-Linewidth FBG Sensor Networks Using Cloud-Based Deep Learning for Land Monitoring. Sensors 2025, 25, 5627. <a href="https://doi.org/10.3390/s25185627">Publication link</a></li>
+        <li>Jati, M.P.; Yao, C.-K.; Wu, Y.-C.; Luthfi, M.I.; Yang, S.-H.; <strong>Dehnaw, A.M.</strong>; Peng, P.-C. A Deep Learning Framework for Enhancing High-Frequency Optical Fiber Vibration Sensing from Low-Sampling-Rate FBG Interrogators. Sensors 2025, 25, 4047. <a href="https://doi.org/10.3390/s25134047">Publication link</a></li>
+        <li>M. P. Jati, C. -K. Yao, M. I. Luthfi, Y. -C. Wu, <strong>A. M. Dehnaw</strong> and P. -C. Peng, &quot;Fiber Bragg Grating-Tunable Delay Line Interferometer for High Precision Vibration Sensing,&quot; in IEEE Sensors Journal, vol. 25, no. 19, pp. 37110-37123, 1 Oct.1, 2025. <a href="https://doi.org/10.1109/JSEN.2025.3602585">Publication link</a></li>
+        <li>M. Augustine Arockiyadoss, C. -K. Yao, P. Kumar, Y. -J. Chung, <strong>A. Mulatie Dehnaw</strong> and P. -C. Peng, &quot;Integration of FBG Reflection and Transmission Spectra for Sensing Capacity Enhancement With Transformer CNN Demodulation,&quot; in IEEE Sensors Journal, vol. 25, no. 13, pp. 26169-26179, 1 July1, 2025. <a href="https://doi.org/10.1109/JSEN.2025.3571065">Publication link</a></li>
+        <li>C.-K. Yao, P. Kumar, B.-X. Liu, <strong>A.M. Dehnaw</strong>, and P.-C Peng, “Simultaneous Vibration and Temperature Real-Time Monitoring Using Single Fiber Bragg Grating and Free Space Optics,” Appl. Sci., vol. 14, no. 23, 11099, November 28, 2024. <a href="https://doi.org/10.3390/app142311099">Publication link</a></li>
+        <li><strong>A.M. Dehnaw</strong>, Y.-J. Lu, J.-H. Shih, C.-K. Yao, M.A. Bitew, and P.-C. Peng, “Deep Neural Network Optimization for Efficient Gas Detection Systems in Edge Intelligence Environments,” Processes, vol. 12, no. 12, 2638, November 22, 2024. <a href="https://doi.org/10.3390/pr12122638">Publication link</a></li>
+        <li>S.D. Bogale, C.-K. Yao, Y.C. Manie, <strong>A.M. Dehnaw</strong>, M.A. Tefera, W.-L. Li, Z.-G. Zhong, and P.-C. Peng, “Demodulating Optical Wireless Communication of FBG Sensing with Turbulence-Caused Noise by Stacked Denoising Autoencoders and the Deep Belief Network,” Electronics, vol. 13, no. 20, 4127, October 20, 2024. <a href="https://doi.org/10.3390/electronics13204127">Publication link</a></li>
+        <li>P. Kumar, C. -K. Yao, M. A. Arockiyadoss, <strong>A. M. Dehnaw</strong>, C. -Y. Chang and P. -C. Peng, &quot;YOLO-v7 Improved With Adan Optimizer: Realizing Orphaned Fiber Bragg Grating to Sense Superimposed Personalized Dynamic Strain,&quot; in IEEE Sensors Journal, vol. 24, no. 23, pp. 39923-39933, Dec.1, 2024. <a href="https://doi.org/10.1109/JSEN.2024.3474747">Publication link</a></li>
+        <li>C.-K. Yao, <strong>A.M. Dehnaw</strong>, and P.-C. Peng, “A Multi-Format, Multi-Wavelength Erbium-Doped Fiber Ring Laser Using a Tunable Delay Line Interferometer,” Appl. Sci., vol. 14, no. 16, 6933, August 8, 2024. <a href="https://doi.org/10.3390/app14166933">Publication link</a></li>
+        <li>M.A. Tefera, <strong>A.M. Dehnaw</strong>, Y.C. Manie, C.-K. Yao, S.D. Bogale, and P.-C. Peng, “Advanced Denoising and Meta-Learning Techniques for Enhancing Smart Health Monitoring Using Wearable Sensors,” Future Internet, vol. 16, no. 8, 280, August 5, 2024. <a href="https://doi.org/10.3390/fi16080280">Publication link</a></li>
+        <li>M.A. Arockiyadoss, <strong>A.M. Dehnaw</strong>, Y.C. Manie, S.T. Hayle, C.-K. Yao, C.-H. Peng, P. Kumar, and P.-C. Peng, “Self-Healing Fiber Bragg Grating Sensor System Using Free-Space Optics Link and Machine Learning for Enhancing Temperature Measurement,” Electronics, vol. 13, no. 7, 1276, March 29, 2024. <a href="https://doi.org/10.3390/electronics13071276">Publication link</a></li>
+        <li>M.P. Jati, M.I. Luthfi, C.-K. Yao, <strong>A.M. Dehnaw</strong>, Y.C. Manie, and P.-C. Peng, “An Extremely Close Vibration Frequency Signal Recognition Using Deep Neural Networks,” Appl. Sci., vol. 14, no. 7, 2855, March 28, 2024. <a href="https://doi.org/10.3390/app14072855">Publication link</a></li>
+        <li><strong>A.M. Dehnaw</strong>, Y.C. Manie, L.-Y. Du, C.-K. Yao, J.-W. Jiang, B.-X. Liu, and P.-C. Peng, “Integrated Sensor-Optics Communication System Using Bidirectional Fiber and FSO Channels and Hybrid Deep Learning Techniques,” Sensors, vol. 23, no. 20, 8434, October 13, 2023. <a href="https://doi.org/10.3390/s23208434">Publication link</a></li>
+        <li><strong>A.M. Dehnaw</strong>, Y.C. Manie, L.-Y. Du, C.-K. Yao, Y.-L. Li, S.T. Hayle, and P.-C. Peng, &quot;Bidirectional Free Space Optics Communication for Long-Distance Sensor System,&quot; in Journal of Lightwave Technology, vol. 41, no. 18, pp. 5870-5878, 15 Sept.15, 2023. <a href="https://doi.org/10.1109/JLT.2023.3270864">Publication link</a></li>
+        <li>S.T. Hayle, Y.C. Manie, <strong>A.M. Dehnaw</strong>, Y.-T. Hsu, J.-W. Li, H.-C. Liang, and P.-C. Peng, “Reliable Self-Healing FBG Sensor Network for Improvement of Multipoint Strain Sensing,” Opt. Commun., vol. 499, no. 127286, November 15, 2021. <a href="https://doi.org/10.1016/j.optcom.2021.127286">Publication link</a></li>
+        <li><strong>A.M. Dehnaw</strong>, R.-K. Shiu, R.-B. Chen, J.-W. Li, Y.-C. Manie, H.-C. Liang, and P.-C. Peng, “Self-Start Multi-Wavelength Laser Source with Tunable Delay-Line Interferometer and Optical Fiber Reflector for Wireless Communication System,” Appl. Sci., vol. 11, no. 20, 9553, October 14, 2021. <a href="https://doi.org/10.3390/app11209553">Publication link</a></li>
+        <li><strong>A.M. Dehnaw</strong>, Y.C. Manie, Y.Y. Chen, P.H. Chiu, H.W. Huang, G.W. Chen, and P.C. Peng, “Design Reliable Bus Structure Distributed Fiber Bragg Grating Sensor Network Using Gated Recurrent Unit Network,” Sensors, vol. 20, no. 24, 7355, December 21, 2020. <a href="https://doi.org/10.3390/s20247355">Publication link</a></li>
+      </ol>
+      <h2>International conference publications</h2>
+      <ol class="citations">
+        <li>Y.-J. Chung, P.-H. Yu, S.-J. Chen, C.-C. Weng, <strong>A. M. Dehnaw</strong>, and P.-C. Peng, “Performance comparison of reinforcement learning algorithms for beam alignment in free-space optical communication,” in Proc. 2026 IEEE International Conference on Consumer Electronics-Taiwan (ICCE-TW), 2026, pp. 1-2. <a href="https://ieeexplore.ieee.org/abstract/document/11652563">Publication link</a></li>
+        <li>Y.-C. Liu, <strong>A. M. Dehnaw</strong>, P.-C. Peng, and C.-K. Yao, “Integration of optical sensing and deep learning for reliable defect detection in smart packaging systems,” in Proc. IEEE 44th International Conference on Consumer Electronics (ICCE), Extended Intelligence with Sustainable Embodied AI Everywhere (Smart, Connected, and Sustainable AI-based Consumer Technologies), Raffles Hotel, Dubai, UAE, Feb. 3-5, 2026. <a href="https://ieeexplore.ieee.org/abstract/document/11449664">Publication link</a></li>
+        <li>P. C. Liu, M.-J. Ho, S.-J. Huang, W.-L. Wu, <strong>A. M. Dehnaw</strong>, C.-K. Yao, and P.-C. Peng, “Motion classification and angle estimation using optical fiber sensing and learning models,” in Proc. Optics &amp; Photonics Taiwan International Conference (OPTIC), 30th Annual Meeting of the Photonics Division, National Taiwan University of Science and Technology (NTUST), Taipei, Taiwan, Dec. 4-7, 2025.</li>
+        <li>P. C. Liu, W.-L. Li, S. D. Bogale, Z.-B. Chang, B.-H. Yu, <strong>A. M. Dehnaw</strong>, C.-K. Yao, and P.-C. Peng, “Improving optical sensing signal quality using machine learning for communication systems,” in Proc. Optics &amp; Photonics Taiwan International Conference (OPTIC), 30th Annual Meeting of the Photonics Division, National Taiwan University of Science and Technology (NTUST), Taipei, Taiwan, Dec. 4-7, 2025.</li>
+        <li>S . K. Nagi, <strong>A. M. Dehnaw</strong>, Y.-J. Chung, P. Kumar, Z.-G. Zhong, and P.-C. Peng, &quot;Fiber-Bragg-grating-based optical fiber sensing system integrated with ensemble deep learning for enhanced liquid level sensing,&quot; in Proc. 29th Int. Conf. Opt. Fiber Sensors, vol. 13639, Porto, Portugal, May 2025, Paper 136399N. <a href="https://doi.org/10.1117/12.3061955">Publication link</a></li>
+        <li>J. W. Li, H.-W. Huang, C.-Y. Yu, G.-S. Liu, C.-F. Hsu, M.-J. Ho, <strong>A. M. Dehnaw</strong>, and P.-C. Peng, “Machine learning methods for multipoint FBG sensor-based optical sensing system,” in Proc. Optics &amp; Photonics Taiwan International Conference (OPTIC), 29th Annual Meeting of the Photonics Division, Academia Road, Nankang District, Taipei City, Taiwan, Nov. 26-29, 2024.</li>
+        <li>R. A. Dellimore, <strong>A. M. Dehnaw</strong>, C.-K. Yao, W.-L. Li, and P.-C. Peng, “Vibration measurement of fiber Bragg grating under different stretch tightness conditions using a tunable optical interferometer,” in Proc. Optics &amp; Photonics Taiwan International Conference (OPTIC), 29th Annual Meeting of the Photonics Division, Academia Road, Nankang District, Taipei City, Taiwan, Nov. 26-29, 2024.</li>
+        <li>C. -K. Yao, <strong>A. M. Dehnaw</strong> and P. -C. Peng, &quot;Mitigating the FSO Turbulence Effects on FBG Sensing Using Spectral Traceability,&quot; 2024 IEEE Opto-Electronics and Communications Conference (OECC), Melbourne, Australia, June 30-July 4, 2024, pp. 1-2. <a href="https://ieeexplore.ieee.org/abstract/document/10975422">Publication link</a></li>
+        <li><strong>A. M. Dehnaw</strong>, C. K. Yao, J. W. Jiang, W. B. Wu, Y. S. Lin, Y. C. Manie, and P. C. Peng, &quot; Integrating Sensor and Optical Communication Systems with Bidirectional Free Space Optical Communication Transmission Channels,&quot; In 2023, Optics &amp; Photonics Taiwan International Conference (OPTIC), 28th, Annual Meeting of Photonics Division, Tainan, Taiwan December 1-3, 2023.</li>
+        <li>J. W. Li, Y. C. Manie, P. H. Chiu, <strong>A. M. Dehnaw</strong> and P. C. Peng, &quot;Optical Comb Generator-based Microwave Photonic Filter Performance Improvement Using Multilayer Perceptron (MLP) Neural Network,&quot; 2021 IEEE International Conference on Consumer Electronics-Taiwan (ICCE-TW), Penghu, Taiwan, 2021, pp. 1-2. <a href="https://doi.org/10.1109/ICCE-TW52618.2021.9603173">Publication link</a></li>
+        <li><strong>A. M. Dehnaw</strong>, Y. C. Manie, Y. -Y. Chen, P. -H. Chiu, H. -W. Huang, G. -W. Chen, and P. -C. Peng, “Spectrally Overlapped Wavelength Detection of Optical Sensor Network Using Deep Learning,” In 2020, Optics &amp; Photonics Taiwan International Conference (OPTIC), 25th, Annual Meeting of Photonics Division, Taipei, Taiwan, December 3-5, 2020.</li>
+        <li><strong>A. M. Dehnaw</strong>, Y. C. Manie, Y. Y. Chen, J. W. Li and P. C. Peng, &quot;FBG Sensor Signal Detection Technique Using Multilayer Perceptron Approach for Internet of Things (IoT) Application,&quot; 2020 IEEE International Conference on Consumer Electronics Taiwan (ICCE-Taiwan), Taoyuan, Taiwan, 2020, pp. 1-2. <a href="https://doi.org/10.1109/ICCE-Taiwan49838.2020.9258213">Publication link</a></li>
+      </ol>
+    </section>
+    <section id="talks">
+      <h1 tabindex="-1">Talks and Workshops</h1>
+      <ul>
+        <li><strong>ELTA Program On-site Training Workshop</strong> · Keynote speaker, Taipei, Taiwan, December 2022.</li>
+        <li><strong>The Role of Computing Program in the Computing Landscape</strong> · Seminar, Wolkite University, Ethiopia, March 2018.</li>
+      </ul>
+    </section>
+    <section id="teaching">
+      <h1 tabindex="-1">Teaching</h1>
+      <h2>University teaching</h2>
+      <p>I taught Information Systems at Wolkite University, including Introduction to Information Systems and Data Communication and Computer Networks. I supervised undergraduate students and contributed to curriculum development.</p>
+      <h2>Teaching interests and mentoring</h2>
+      <p>My teaching interests include artificial intelligence, machine learning, data mining, and programming. At Taipei Tech, I have mentored master’s and doctoral students. I have also taught English in schools in Taipei, New Taipei, and Taoyuan.</p>
+    </section>
+    <section id="cv">
+      <h1 tabindex="-1">Curriculum Vitae</h1>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Ph.D., Electrical Engineering and Computer Science</strong> · National Taipei University of Technology, 2023. Dissertation: <em>Long-Distance Optical Fiber Sensing and Free-Space Optical Communication System Based on Deep Learning</em>.</li>
+        <li><strong>M.Sc., Information Science</strong> · Addis Ababa University, 2015. Thesis: <em>Log Data Analysis to Discover User Navigational Behavior: The Case of Adama Science and Technology University Web Users</em>.</li>
+        <li><strong>B.Sc., Information Science</strong> · Jimma University, 2012.</li>
+      </ul>
+      <h2>Academic and professional experience</h2>
+      <ul>
+        <li><strong>Incoming Assistant Professor, AIAM</strong> · National Taipei University, starting February 2027.</li>
+        <li><strong>Postdoctoral Researcher</strong> · National Taipei University of Technology, 2024–present.</li>
+        <li><strong>Part-time English Language Teacher</strong> · Public and private schools in Taiwan, 2022–2024.</li>
+        <li><strong>Doctoral Research Assistant</strong> · National Taipei University of Technology, 2019–2023.</li>
+        <li><strong>Research, Community Services, and Industry Linkage Coordinator</strong> · Wolkite University, 2019.</li>
+        <li><strong>Head, Department of Information Systems</strong> · Wolkite University, 2016–2019.</li>
+        <li><strong>Lecturer, Information Systems</strong> · Wolkite University, 2015–2019.</li>
+        <li><strong>Assistant Lecturer, Information Systems</strong> · Wolkite University, 2012–2013.</li>
+        <li><strong>Library Automation and Digitization Team Member</strong> · Jimma University Library, 2011–2012.</li>
+      </ul>
+      <h2>Selected awards and service</h2>
+      <ul>
+        <li>Best English Teaching Performance Award · ELTA North Center, 2023.</li>
+        <li>Best Leadership Performance Award · Wolkite University, 2017.</li>
+        <li>Best Student Project Award · Jimma University, 2012.</li>
+        <li>Reviewer for academic journals and international conferences, including ICT4DA and MEAAC in 2024.</li>
+        <li>Committee chair for curriculum development and software testing and evaluation at Wolkite University.</li>
+      </ul>
+      <p><a href="#publications">View publications</a></p>
+    </section>
+  </main>
+</div>
+<footer><div class="wrap">© Amare Mulatie Dehnaw</div></footer>
+<script>
+const sections = [...document.querySelectorAll('main > section')];
+const links = document.querySelectorAll('nav a');
+function showPage(moveFocus) {
+  const id = location.hash.slice(1);
+  const active = sections.find(section => section.id === id) || sections[0];
+  for (const section of sections) section.hidden = section !== active;
+  for (const link of links) {
+    if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  if (moveFocus) {
+    active.querySelector('h1').focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+}
+window.addEventListener('hashchange', () => showPage(true));
+showPage(false);
+
+const themeButton = document.querySelector('#theme');
+function setTheme(theme) {
+  const light = theme === 'light';
+  document.documentElement.dataset.theme = light ? 'light' : 'dark';
+  themeButton.textContent = light ? '☀' : '☾';
+  themeButton.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
+}
+try { setTheme(localStorage.getItem('academic-site-theme')); } catch { setTheme('dark'); }
+themeButton.hidden = false;
+themeButton.addEventListener('click', () => {
+  const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  setTheme(theme);
+  try { localStorage.setItem('academic-site-theme', theme); } catch { /* the toggle still works */ }
+});
+</script>
+</body>
+</html>
